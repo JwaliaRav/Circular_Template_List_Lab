@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/CircularTemplatedList.dir/main.cpp.o CMakeFiles/CircularTemplatedList.dir/Media.cpp.o CMakeFiles/CircularTemplatedList.dir/Song.cpp.o CMakeFiles/CircularTemplatedList.dir/Podcast.cpp.o CMakeFiles/CircularTemplatedList.dir/LinkedList.cpp.o -o CircularTemplatedList
